@@ -1,0 +1,105 @@
+{
+ "assembly_body_interference_positive_volumes": [],
+ "shell_pair_interference": [],
+ "dock_interference_positive_volumes": [],
+ "wall_thickness": {
+  "probes": [
+   {
+    "name": "front_left_wall_at_Y0_Z12.5",
+    "thickness_mm": [
+     1.55
+    ]
+   },
+   {
+    "name": "front_right_wall_at_Y0_Z12.5",
+    "thickness_mm": [
+     1.55
+    ]
+   },
+   {
+    "name": "front_top_wall_around_mic_hole_edge_X=23_Z9",
+    "thickness_mm": [
+     3.85
+    ]
+   },
+   {
+    "name": "front_top_wall_Y_thickness_at_mic_groove_center_X20_Z8.6",
+    "thickness_mm": []
+   },
+   {
+    "name": "front_top_wall_Y_thickness_normal_X10_Z9",
+    "thickness_mm": [
+     1.55
+    ]
+   },
+   {
+    "name": "back_bottom_floor_at_battery_X0_Y0 (Z ray)",
+    "thickness_mm": [
+     1.55
+    ]
+   },
+   {
+    "name": "back_bottom_floor_under_iron_X=-30_Y27.5",
+    "thickness_mm": [
+     2.5
+    ]
+   }
+  ],
+  "min_thickness_mm": 1.55,
+  "mic_groove_residual_wall_Y_thickness_mm": [
+   1.16
+  ]
+ },
+ "dock_world_origin_w0": [
+  0.0,
+  0.0,
+  4.893085933368698
+ ],
+ "typec_plug_envelope_min_world_z_mm": 8.12,
+ "stl_files": {
+  "front_shell": "D:/prowork/2026-12-29-20-39-26\\enclosure\\stl\\front_shell.stl",
+  "back_shell": "D:/prowork/2026-12-29-20-39-26\\enclosure\\stl\\back_shell.stl",
+  "knob_cap": "D:/prowork/2026-12-29-20-39-26\\enclosure\\stl\\knob_cap.stl",
+  "rec_key_cap": "D:/prowork/2026-12-29-20-39-26\\enclosure\\stl\\rec_key_cap.stl",
+  "power_slider_cap": "D:/prowork/2026-12-29-20-39-26\\enclosure\\stl\\power_slider_cap.stl",
+  "mic_duct_ring": "D:/prowork/2026-12-29-20-39-26\\enclosure\\stl\\mic_duct_ring.stl",
+  "dock_body": "D:/prowork/2026-12-29-20-39-26\\enclosure\\stl\\dock_body.stl"
+ },
+ "bbox_local_dims_mm": {
+  "front_shell": [
+   104.01,
+   70.01,
+   12.21
+  ],
+  "back_shell": [
+   104.01,
+   70.01,
+   6.61
+  ],
+  "knob_cap": [
+   15.74,
+   15.74,
+   11.01
+  ],
+  "rec_key_cap": [
+   8.5,
+   8.5,
+   6.3
+  ],
+  "power_slider_cap": [
+   5.45,
+   6.4,
+   3.8
+  ],
+  "mic_duct_ring": [
+   12.0,
+   10.92,
+   1.22
+  ],
+  "dock_body": [
+   77.0,
+   80.5,
+   31.0
+  ]
+ }
+}

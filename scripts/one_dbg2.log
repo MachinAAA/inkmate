@@ -1,0 +1,17 @@
+Adding duplicate image handler for 'PNG file'
+Adding duplicate image handler for 'JPEG file'
+Adding duplicate image handler for 'TIFF file'
+Adding duplicate image handler for 'GIF file'
+Adding duplicate image handler for 'PNM file'
+Adding duplicate image handler for 'PCX file'
+Adding duplicate image handler for 'IFF file'
+Adding duplicate image handler for 'Windows icon file'
+Adding duplicate image handler for 'Windows cursor file'
+Adding duplicate image handler for 'Windows animated cursor file'
+Adding duplicate image handler for 'TGA file'
+Adding duplicate image handler for 'XPM file'
+0 [('走线 [/BAT_RAW] (B.Cu), 长度: 4.9273 mm', {'x': 57.6841, 'y': 113.5159}), ('走线 [/BAT_RAW] (B.Cu), 长度: 2.9710 mm', {'x': 59.7849, 'y': 86.4286})]
+1 [('TP2 的PTH 焊盘 1 [/TP_IO42]', {'x': 84.5, 'y': 70.8}), ('F.Cu 上 U1 的焊盘 35 [/TP_IO42]', {'x': 95.59, 'y': 70.25})]
+nc 23 netname /BAT_RAW
+src len 13 dst len 8
+manual astar result: 118

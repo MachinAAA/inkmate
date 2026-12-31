@@ -1,0 +1,19 @@
+[mainboard] iter 0: errors=0 {} unconnected=4 parity=0
+  bridge FAILED 走线 [/RTS_N] (F.Cu), 长度: 1.3356 mm -> F.Cu 上 U2 的焊盘 14 [/RTS_N] src=9 dst=21 found0=True found1=True
+[mainboard] iter 0 added bridges=3, failed=1 (SAVED), t=1.8s
+[mainboard] iter 1: errors=0 {} unconnected=1 parity=0
+  bridge FAILED 走线 [/RTS_N] (F.Cu), 长度: 1.3356 mm -> F.Cu 上 U2 的焊盘 14 [/RTS_N] src=9 dst=21 found0=True found1=True
+[mainboard] iter 1 added bridges=0, failed=1 (SAVED), t=1.5s
+[mainboard] No bridges added this round, stopping.
+Adding duplicate image handler for 'PNG file'
+Adding duplicate image handler for 'JPEG file'
+Adding duplicate image handler for 'TIFF file'
+Adding duplicate image handler for 'GIF file'
+Adding duplicate image handler for 'PNM file'
+Adding duplicate image handler for 'PCX file'
+Adding duplicate image handler for 'IFF file'
+Adding duplicate image handler for 'Windows icon file'
+Adding duplicate image handler for 'Windows cursor file'
+Adding duplicate image handler for 'Windows animated cursor file'
+Adding duplicate image handler for 'TGA file'
+Adding duplicate image handler for 'XPM file'

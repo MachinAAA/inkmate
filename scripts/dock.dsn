@@ -1,0 +1,268 @@
+(pcb scripts/dock.dsn
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "9.0.9")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  130000 -134000  70000 -134000  70000 -66000  130000 -66000
+            130000 -134000)
+    )
+    (keepout "" (polygon signal 0  73141.2 -75934.1  72900 -76034  72692.9 -76192.9  72534 -76400
+            72434.1 -76641.2  72400 -76900  72434.1 -86358.8  72534 -86600
+            72692.9 -86807.1  72900 -86966  73141.2 -87065.9  73400 -87100
+            82858.8 -87065.9  83100 -86966  83307.1 -86807.1  83466 -86600
+            83565.9 -86358.8  83600 -86100  83565.9 -76641.2  83466 -76400
+            83307.1 -76192.9  83100 -76034  82858.8 -75934.1  82600 -75900
+            73141.2 -75934.1))
+    (keepout "" (polygon signal 0  117141 -75934.1  116900 -76034  116693 -76192.9  116534 -76400
+            116434 -76641.2  116400 -76900  116434 -86358.8  116534 -86600
+            116693 -86807.1  116900 -86966  117141 -87065.9  117400 -87100
+            126859 -87065.9  127100 -86966  127307 -86807.1  127466 -86600
+            127566 -86358.8  127600 -86100  127566 -76641.2  127466 -76400
+            127307 -76192.9  127100 -76034  126859 -75934.1  126600 -75900
+            117141 -75934.1))
+    (via "Via[0-1]_600:300_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component InkMate:Pogo_YZ71315090P
+      (place J2 88000.000000 -81500.000000 front 0.000000 (PN "Pogo-5V_DOCK"))
+      (place J3 96000.000000 -81500.000000 front 0.000000 (PN "Pogo-GND"))
+      (place J5 112000.000000 -81500.000000 front 0.000000 (PN "Pogo-USB_DM"))
+      (place J4 104000.000000 -81500.000000 front 0.000000 (PN "Pogo-USB_DP"))
+    )
+    (component InkMate:NPTH_Hole_2.5
+      (place MH3 76000.000000 -122000.000000 front 0.000000 (PN NPTH2.5))
+      (place MH1 76000.000000 -70000.000000 front 0.000000 (PN NPTH2.5))
+      (place MH2 124000.000000 -70000.000000 front 0.000000 (PN NPTH2.5))
+      (place MH4 124000.000000 -122000.000000 front 0.000000 (PN NPTH2.5))
+    )
+    (component InkMate:WirePad_D1.0
+      (place J9 103810.000000 -106000.000000 front 0.000000 (PN "焊线兜底-USB_DM"))
+      (place J7 98730.000000 -106000.000000 front 0.000000 (PN "焊线兜底-GND"))
+      (place J8 101270.000000 -106000.000000 front 0.000000 (PN "焊线兜底-USB_DP"))
+      (place J6 96190.000000 -106000.000000 front 0.000000 (PN "焊线兜底-5V_DOCK"))
+    )
+    (component InkMate:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+      (place R1 115700.000000 -122800.000000 front 0.000000 (PN 5.1k))
+    )
+    (component "InkMate:SOT-23-6_Handsoldering"
+      (place U1 95800.000000 -95200.000000 front 0.000000 (PN "USBLC6-2SC6"))
+    )
+    (component "InkMate:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+      (place J1 100000.000000 -121000.000000 front 0.000000 (PN "TYPE-C-31-M-12"))
+    )
+    (component InkMate:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder::1
+      (place R2 101300.000000 -69200.000000 front -90.000000 (PN 5.1k))
+    )
+  )
+  (library
+    (image InkMate:Pogo_YZ71315090P
+      (outline (path signal 50  -1550 1550  1550 1550  1550 -1550  -1550 -1550  -1550 1550))
+      (outline (path signal 100  1000 0  980.785 -195.09  923.88 -382.683  831.47 -555.57
+            707.107 -707.107  555.57 -831.47  382.683 -923.88  195.09 -980.785
+            0 -1000  -195.09 -980.785  -382.683 -923.88  -555.57 -831.47
+            -707.107 -707.107  -831.47 -555.57  -923.88 -382.683  -980.785 -195.09
+            -1000 0  -980.785 195.09  -923.88 382.683  -831.47 555.57  -707.107 707.107
+            -555.57 831.47  -382.683 923.88  -195.09 980.785  0 1000  195.09 980.785
+            382.683 923.88  555.57 831.47  707.107 707.107  831.47 555.57
+            923.88 382.683  980.785 195.09  1000 0))
+      (pin Round[A]Pad_2600.000000_um 1 0 0)
+    )
+    (image InkMate:NPTH_Hole_2.5
+      (outline (path signal 50  -1750 1750  1750 1750  1750 -1750  -1750 -1750  -1750 1750))
+      (keepout "" (circle F.Cu 2900))
+      (keepout "" (circle B.Cu 2900))
+    )
+    (image InkMate:WirePad_D1.0
+      (outline (path signal 50  -1450 1450  1450 1450  1450 -1450  -1450 -1450  -1450 1450))
+      (pin Round[A]Pad_2100.000000_um 1 0 0)
+    )
+    (image InkMate:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+      (outline (path signal 120  -227.064 735  227.064 735))
+      (outline (path signal 120  -227.064 -735  227.064 -735))
+      (outline (path signal 50  -1850 950  1850 950  1850 -950  -1850 -950  -1850 950))
+      (outline (path signal 100  -1000 625  1000 625  1000 -625  -1000 -625  -1000 625))
+      (pin RoundRect[T]Pad_1200.000000x1400.000000_250.951000_um_0.000000_0 1 -1000 0)
+      (pin RoundRect[T]Pad_1200.000000x1400.000000_250.951000_um_0.000000_0 2 1000 0)
+    )
+    (image "InkMate:SOT-23-6_Handsoldering"
+      (outline (path signal 120  -900 -1610  900 -1610))
+      (outline (path signal 120  100 1610  -700 1610))
+      (outline (path signal 120  100 1610  900 1610))
+      (outline (path signal 50  -2400 1800  2400 1800))
+      (outline (path signal 50  -2400 -1800  -2400 1800))
+      (outline (path signal 50  2400 1800  2400 -1800))
+      (outline (path signal 50  2400 -1800  -2400 -1800))
+      (outline (path signal 100  -900 900  -900 -1550))
+      (outline (path signal 100  -900 900  -250 1550))
+      (outline (path signal 100  900 1550  -250 1550))
+      (outline (path signal 100  900 1550  900 -1550))
+      (outline (path signal 100  900 -1550  -900 -1550))
+      (pin RoundRect[T]Pad_1560.000000x650.000000_163.118000_um_0.000000_0 1 -1350 950)
+      (pin RoundRect[T]Pad_1560.000000x650.000000_163.118000_um_0.000000_0 2 -1350 0)
+      (pin RoundRect[T]Pad_1560.000000x650.000000_163.118000_um_0.000000_0 3 -1350 -950)
+      (pin RoundRect[T]Pad_1560.000000x650.000000_163.118000_um_0.000000_0 4 1350 -950)
+      (pin RoundRect[T]Pad_1560.000000x650.000000_163.118000_um_0.000000_0 5 1350 0)
+      (pin RoundRect[T]Pad_1560.000000x650.000000_163.118000_um_0.000000_0 6 1350 950)
+    )
+    (image "InkMate:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+      (outline (path signal 120  -4700 1900  -4700 -100))
+      (outline (path signal 120  -4700 -2000  -4700 -3900))
+      (outline (path signal 120  -4700 -3900  4700 -3900))
+      (outline (path signal 120  4700 1900  4700 -100))
+      (outline (path signal 120  4700 -2000  4700 -3900))
+      (outline (path signal 50  -5320 5270  -5320 -4150))
+      (outline (path signal 50  -5320 5270  5320 5270))
+      (outline (path signal 50  -5320 -4150  5320 -4150))
+      (outline (path signal 50  5320 5270  5320 -4150))
+      (outline (path signal 100  -4470 3650  -4470 -3650))
+      (outline (path signal 100  -4470 3650  4470 3650))
+      (outline (path signal 100  -4470 -3650  4470 -3650))
+      (outline (path signal 100  4470 3650  4470 -3650))
+      (pin Rect[T]Pad_600.000000x1450.000000_um A1 -3250 4045)
+      (pin Rect[T]Pad_600.000000x1450.000000_um A4 -2450 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um A5 -1250 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um A6 -250 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um A7 250 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um A8 1250 4045)
+      (pin Rect[T]Pad_600.000000x1450.000000_um A9 2450 4045)
+      (pin Rect[T]Pad_600.000000x1450.000000_um A12 3250 4045)
+      (pin Rect[T]Pad_600.000000x1450.000000_um B1 3250 4045)
+      (pin Rect[T]Pad_600.000000x1450.000000_um B4 2450 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um B5 1750 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um B6 750 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um B7 -750 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um B8 -1750 4045)
+      (pin Rect[T]Pad_600.000000x1450.000000_um B9 -2450 4045)
+      (pin Rect[T]Pad_600.000000x1450.000000_um B12 -3250 4045)
+      (pin Oval[A]Pad_1000.000000x2100.000000_um S1 -4320 3130)
+      (pin Oval[A]Pad_1000.000000x1600.000000_um S1@1 -4320 -1050)
+      (pin Oval[A]Pad_1000.000000x2100.000000_um S1@2 4320 3130)
+      (pin Oval[A]Pad_1000.000000x1600.000000_um S1@3 4320 -1050)
+      (keepout "" (circle F.Cu 1050 -2890 2600))
+      (keepout "" (circle B.Cu 1050 -2890 2600))
+      (keepout "" (circle F.Cu 1050 2890 2600))
+      (keepout "" (circle B.Cu 1050 2890 2600))
+    )
+    (image InkMate:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder::1
+      (outline (path signal 120  -227.064 -735  227.064 -735))
+      (outline (path signal 120  -227.064 735  227.064 735))
+      (outline (path signal 50  -1850 950  -1850 -950  1850 -950  1850 950  -1850 950))
+      (outline (path signal 100  -1000 625  -1000 -625  1000 -625  1000 625  -1000 625))
+      (pin RoundRect[T]Pad_1200.000000x1400.000000_250.951000_um_0.000000_0 1 -1000 0)
+      (pin RoundRect[T]Pad_1200.000000x1400.000000_250.951000_um_0.000000_0 2 1000 0)
+    )
+    (padstack Round[A]Pad_2100.000000_um
+      (shape (circle F.Cu 2100))
+      (shape (circle B.Cu 2100))
+      (attach off)
+    )
+    (padstack Round[A]Pad_2600.000000_um
+      (shape (circle F.Cu 2600))
+      (shape (circle B.Cu 2600))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1000.000000x1600.000000_um
+      (shape (path F.Cu 1000  0 -300  0 300))
+      (shape (path B.Cu 1000  0 -300  0 300))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1000.000000x2100.000000_um
+      (shape (path F.Cu 1000  0 -550  0 550))
+      (shape (path B.Cu 1000  0 -550  0 550))
+      (attach off)
+    )
+    (padstack RoundRect[T]Pad_1200.000000x1400.000000_250.951000_um_0.000000_0
+      (shape (polygon F.Cu 0  -600.951 450  -581.848 546.035  -527.449 627.449  -446.035 681.848
+            -349.999 700.95  350 700.951  446.035 681.848  527.449 627.449
+            581.848 546.035  600.95 449.999  600.951 -450  581.848 -546.035
+            527.449 -627.449  446.035 -681.848  349.999 -700.95  -350 -700.951
+            -446.035 -681.848  -527.449 -627.449  -581.848 -546.035  -600.95 -449.999
+            -600.951 450))
+      (attach off)
+    )
+    (padstack RoundRect[T]Pad_1560.000000x650.000000_163.118000_um_0.000000_0
+      (shape (polygon F.Cu 0  -780.618 162.5  -768.201 224.923  -732.842 277.842  -679.923 313.201
+            -617.5 325.618  617.5 325.618  679.923 313.201  732.842 277.842
+            768.201 224.923  780.618 162.5  780.618 -162.5  768.201 -224.923
+            732.842 -277.842  679.923 -313.201  617.5 -325.618  -617.5 -325.618
+            -679.923 -313.201  -732.842 -277.842  -768.201 -224.923  -780.618 -162.5
+            -780.618 162.5))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_300.000000x1450.000000_um
+      (shape (rect F.Cu -150 -725 150 725))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_600.000000x1450.000000_um
+      (shape (rect F.Cu -300 -725 300 725))
+      (attach off)
+    )
+    (padstack "Via[0-1]_600:300_um"
+      (shape (circle F.Cu 600))
+      (shape (circle B.Cu 600))
+      (attach off)
+    )
+  )
+  (network
+    (net /CC2
+      (pins J1-B5 R2-1)
+    )
+    (net /CC1
+      (pins R1-1 J1-A5)
+    )
+    (net GND
+      (pins J3-1 R1-2 J7-1 U1-2 J1-A1 J1-A12 J1-B1 J1-B12 J1-S1 J1-S1@1 J1-S1@2 J1-S1@3
+        R2-2)
+    )
+    (net /5V_DOCK
+      (pins J2-1 U1-5 J1-A4 J1-A9 J1-B4 J1-B9 J6-1)
+    )
+    (net /USB_DP
+      (pins U1-1 U1-6 J1-A6 J1-B6 J4-1 J8-1)
+    )
+    (net "unconnected-(J1-SBU1-PadA8)"
+      (pins J1-A8)
+    )
+    (net "unconnected-(J1-SBU2-PadB8)"
+      (pins J1-B8)
+    )
+    (net /USB_DM
+      (pins J9-1 U1-3 U1-4 J5-1 J1-A7 J1-B7)
+    )
+    (class kicad_default /5V_DOCK /CC1 /CC2 /USB_DM /USB_DP GND "unconnected-(J1-SBU1-PadA8)"
+      "unconnected-(J1-SBU2-PadB8)"
+      (circuit
+        (use_via "Via[0-1]_600:300_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)

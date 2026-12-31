@@ -1,0 +1,129 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-31T19:14:29+0800",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.9",
+    "schematic_parity": [],
+    "source": "dock.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "走线末端悬空",
+            "items": [
+                {
+                    "description": "走线 [/USB_DP] (F.Cu), 长度: 2.3404 mm",
+                    "pos": {
+                        "x": 101.3548,
+                        "y": 110.6924
+                    },
+                    "uuid": "360b9960-ebe0-463c-9e33-4a58d6551019"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "走线末端悬空",
+            "items": [
+                {
+                    "description": "走线 [/USB_DP] (B.Cu), 长度: 2.3404 mm",
+                    "pos": {
+                        "x": 101.3548,
+                        "y": 110.6924
+                    },
+                    "uuid": "6c0596db-6bfa-47cf-9664-0fd596b81873"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "走线末端悬空",
+            "items": [
+                {
+                    "description": "走线 [/5V_DOCK] (B.Cu), 长度: 1.7502 mm",
+                    "pos": {
+                        "x": 102.45,
+                        "y": 113.9677
+                    },
+                    "uuid": "16c69b49-fa31-43f4-8de5-427e230088f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 J9",
+                    "pos": {
+                        "x": 103.81,
+                        "y": 106.0
+                    },
+                    "uuid": "8f1d8005-fe0b-4a82-9b1e-b981d45dce9e"
+                },
+                {
+                    "description": "封装 J8",
+                    "pos": {
+                        "x": 101.27,
+                        "y": 106.0
+                    },
+                    "uuid": "c442af42-4f0b-445d-bb5e-323e0ebb6099"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 J8",
+                    "pos": {
+                        "x": 101.27,
+                        "y": 106.0
+                    },
+                    "uuid": "c442af42-4f0b-445d-bb5e-323e0ebb6099"
+                },
+                {
+                    "description": "封装 J7",
+                    "pos": {
+                        "x": 98.73,
+                        "y": 106.0
+                    },
+                    "uuid": "c762e664-6cbb-444d-b22b-5d1c50767acc"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 J7",
+                    "pos": {
+                        "x": 98.73,
+                        "y": 106.0
+                    },
+                    "uuid": "c762e664-6cbb-444d-b22b-5d1c50767acc"
+                },
+                {
+                    "description": "封装 J6",
+                    "pos": {
+                        "x": 96.19,
+                        "y": 106.0
+                    },
+                    "uuid": "cbea7340-da47-4712-978c-c8a3349e841c"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+[mainboard] kicad-cli drc rc=0
+发现 66 条违规项
+发现 10 个未连接的项目
+发现 0 个原理图一致性问题
+保存 DRC 报告到 D:/prowork/2026-12-29-20-39-26\scripts\mainboard_drc.json
+[mainboard] violations=66 (errors=33, warnings=33), unconnected=10, parity=0
+[mainboard] error types: {'copper_edge_clearance': 33}
+[mainboard] warning types: {'courtyards_overlap': 33}
+  ERR copper_edge_clearance at {'x': 129.837061, 'y': 79.88886}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2833 mm) | ['Edge.Cuts 上的 线段', '走线 [+3V3] (F.Cu), 长度: 3.3022 mm']
+  ERR copper_edge_clearance at {'x': 61.914729, 'y': 94.557644}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2113 mm) | ['Edge.Cuts 上的 线段', '走线 [+3V3] (F.Cu), 长度: 1.2165 mm']
+  ERR copper_edge_clearance at {'x': 61.914729, 'y': 94.557644}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2172 mm) | ['Edge.Cuts 上的 线段', '走线 [+3V3] (F.Cu), 长度: 1.6032 mm']
+  ERR copper_edge_clearance at {'x': 61.914729, 'y': 94.557644}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2293 mm) | ['Edge.Cuts 上的 线段', '走线 [+3V3] (F.Cu), 长度: 1.1882 mm']
+  ERR copper_edge_clearance at {'x': 111.64805, 'y': 94.728361}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2709 mm) | ['Edge.Cuts 上的 线段', '走线 [+3V3] (F.Cu), 长度: 4.0117 mm']
+  ERR copper_edge_clearance at {'x': 61.914729, 'y': 94.557644}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2223 mm) | ['Edge.Cuts 上的 线段', '走线 [+3V3] (F.Cu), 长度: 7.2231 mm']
+  ERR copper_edge_clearance at {'x': 61.914729, 'y': 94.557644}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2113 mm) | ['Edge.Cuts 上的 线段', '走线 [+3V3] (F.Cu), 长度: 5.0062 mm']
+  ERR copper_edge_clearance at {'x': 56.184148, 'y': 108.429985}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2180 mm) | ['Edge.Cuts 上的 线段', '走线 [/STDBY_RAW] (B.Cu), 长度: 3.9698 mm']
+  ERR copper_edge_clearance at {'x': 54.6, 'y': 110.494486}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2385 mm) | ['Edge.Cuts 上的 线段', '走线 [/STDBY_RAW] (B.Cu), 长度: 5.0483 mm']
+  ERR copper_edge_clearance at {'x': 127.5, 'y': 116.5}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2017 mm) | ['ENC1 的 NPTH 焊盘', '走线 [/SD_DAT3] (F.Cu), 长度: 3.1609 mm']
+  ERR copper_edge_clearance at {'x': 111.64805, 'y': 94.728361}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2626 mm) | ['Edge.Cuts 上的 线段', '走线 [/SD_DAT3] (B.Cu), 长度: 3.5089 mm']
+  ERR copper_edge_clearance at {'x': 51.0, 'y': 68.0}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2466 mm) | ['Edge.Cuts 上的 线段', '走线 [/USB_DM_RAW] (F.Cu), 长度: 1.3483 mm']
+  ERR copper_edge_clearance at {'x': 51.0, 'y': 68.0}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2466 mm) | ['Edge.Cuts 上的 线段', '走线 [/USB_DM_RAW] (F.Cu), 长度: 0.2485 mm']
+  ERR copper_edge_clearance at {'x': 51.0, 'y': 68.0}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2466 mm) | ['Edge.Cuts 上的 线段', '走线 [/USB_DM_RAW] (F.Cu), 长度: 25.8190 mm']
+  ERR copper_edge_clearance at {'x': 51.0, 'y': 68.0}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2223 mm) | ['Edge.Cuts 上的 线段', '过孔 [/USB_DM_RAW] (F.Cu - B.Cu)']
+  ERR copper_edge_clearance at {'x': 127.5, 'y': 116.5}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2305 mm) | ['ENC1 的 NPTH 焊盘', '走线 [/IO0] (B.Cu), 长度: 1.1493 mm']
+  ERR copper_edge_clearance at {'x': 127.5, 'y': 116.5}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2027 mm) | ['ENC1 的 NPTH 焊盘', '走线 [/IO0] (B.Cu), 长度: 0.5679 mm']
+  ERR copper_edge_clearance at {'x': 127.5, 'y': 116.5}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2340 mm) | ['ENC1 的 NPTH 焊盘', '走线 [/IO0] (B.Cu), 长度: 4.8383 mm']
+  ERR copper_edge_clearance at {'x': 127.5, 'y': 116.5}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2027 mm) | ['ENC1 的 NPTH 焊盘', '走线 [/IO0] (B.Cu), 长度: 1.2992 mm']
+  ERR copper_edge_clearance at {'x': 61.914729, 'y': 94.557644}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2142 mm) | ['Edge.Cuts 上的 线段', '走线 [/VBAT] (B.Cu), 长度: 0.8789 mm']
+  UNCONN sample: {'description': '项目之间的连接缺失', 'items': [{'description': 'F.Cu 上 U2 的焊盘 5 [/CH340_DP]', 'pos': {'x': 71.525, 'y': 74.635}, 'uuid': '961c59d5-d738-4147-8eae-4c4c26b3d0bf'}, {'description': 'F.Cu 上 R2 的焊盘 2 [/CH340_DP]', 'pos': {'x': 133.2, 'y': 76.8}, 'uuid': 'fede3193-7455-4715-ba18-92e3e2b529c5'}], 'severity': 'error', 'type': 'unconnected_items'}
+  UNCONN sample: {'description': '项目之间的连接缺失', 'items': [{'description': 'F.Cu 上 U2 的焊盘 6 [/CH340_DM]', 'pos': {'x': 71.525, 'y': 75.905}, 'uuid': 'ee9f1b8b-04ce-4eac-9745-d3440377a88b'}, {'description': 'F.Cu 上 R3 的焊盘 2 [/CH340_DM]', 'pos': {'x': 139.2, 'y': 69.3}, 'uuid': 'fb0887f7-18a4-49d7-a0f6-d19d790e7d18'}], 'severity': 'error', 'type': 'unconnected_items'}
+  UNCONN sample: {'description': '项目之间的连接缺失', 'items': [{'description': '走线 [/STDBY_SNS] (F.Cu), 长度: 0.5259 mm', 'pos': {'x': 98.13, 'y': 69.7241}, 'uuid': '9cd9279f-01ba-4c1b-bc4e-064e44d44ac6'}, {'description': 'F.Cu 上 R13 的焊盘 2 [/STDBY_SNS]', 'pos': {'x': 52.7, 'y': 87.8}, 'uuid': '062df25b-71cd-42dd-a2a9-446d3a7d9e07'}], 'severity': 'error', 'type': 'unconnecte
+  UNCONN sample: {'description': '项目之间的连接缺失', 'items': [{'description': 'F.Cu 上 Q4 的焊盘 2 [/DTR_N]', 'pos': {'x': 109.5, 'y': 82.45}, 'uuid': 'ce50e65e-dc2f-4464-90f2-a8a8fdb097dd'}, {'description': '走线 [/DTR_N] (F.Cu), 长度: 0.3791 mm', 'pos': {'x': 76.475, 'y': 73.365}, 'uuid': '9916cb35-e92f-4cc6-ac26-affb52208c2e'}], 'severity': 'error', 'type': 'unconnected_items
+  UNCONN sample: {'description': '项目之间的连接缺失', 'items': [{'description': 'F.Cu 上 R4 的焊盘 2 [/EN_QB]', 'pos': {'x': 52.7, 'y': 85.8}, 'uuid': 'be72bb95-9dbd-424c-975a-a40c06319810'}, {'description': 'F.Cu 上 Q3 的焊盘 1 [/EN_QB]', 'pos': {'x': 114.05, 'y': 89.0}, 'uuid': 'bd8b503d-1f2b-494b-8df5-0a73e6a15eb8'}], 'severity': 'error', 'type': 'unconnected_items'}
+[dock] kicad-cli drc rc=0
+发现 6 条违规项
+发现 0 个未连接的项目
+发现 0 个原理图一致性问题
+保存 DRC 报告到 D:/prowork/2026-12-29-20-39-26\scripts\dock_drc.json
+[dock] violations=6 (errors=0, warnings=6), unconnected=0, parity=0
+[dock] error types: {}
+[dock] warning types: {'track_dangling': 3, 'courtyards_overlap': 3}

@@ -1,0 +1,4 @@
+[mainboard] saved skeleton PCB: D:/prowork/2026-12-29-20-39-26\hardware\mainboard\mainboard.kicad_pcb, footprints=90
+[mainboard] route_input.json written, pads=269, nets=54
+[dock] saved skeleton PCB: D:/prowork/2026-12-29-20-39-26\hardware\dock\dock.kicad_pcb, footprints=16
+[dock] route_input.json written, pads=44, nets=6

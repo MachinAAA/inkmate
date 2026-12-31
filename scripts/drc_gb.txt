@@ -1,0 +1,10 @@
+[mainboard] kicad-cli drc rc=0
+发现 39 条违规项
+发现 2 个未连接的项目
+发现 0 个原理图一致性问题
+保存 DRC 报告到 D:/prowork/2026-12-29-20-39-26\scripts\mainboard_drc.json
+[mainboard] violations=39 (errors=0, warnings=39), unconnected=2, parity=0
+[mainboard] error types: {}
+[mainboard] warning types: {'track_dangling': 2, 'courtyards_overlap': 37}
+  UNCONN sample: {'description': '项目之间的连接缺失', 'items': [{'description': '走线 [/STDBY_RAW] (B.Cu), 长度: 5.0353 mm', 'pos': {'x': 58.0858, 'y': 117.274}, 'uuid': 'e6907880-8c4d-4060-a17a-03e543c80150'}, {'description': '走线 [/STDBY_RAW] (B.Cu), 长度: 4.3998 mm', 'pos': {'x': 61.1969, 'y': 85.6845}, 'uuid': '40090b10-8463-4c01-8603-55ca1ffb1d6d'}], 'severity': 'error', 'ty
+  UNCONN sample: {'description': '项目之间的连接缺失', 'items': [{'description': 'TP2 的PTH 焊盘 1 [/TP_IO42]', 'pos': {'x': 84.5, 'y': 70.8}, 'uuid': 'b1aa231b-9674-4733-86e3-d86815b41c27'}, {'description': 'F.Cu 上 U1 的焊盘 35 [/TP_IO42]', 'pos': {'x': 95.59, 'y': 70.25}, 'uuid': 'e81cb4cc-48ee-4970-9a77-b676583f8434'}], 'severity': 'error', 'type': 'unconnected_items'}

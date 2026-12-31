@@ -1,0 +1,58 @@
+(footprint "Buzzer_HNB09A03"
+  (version 20241229)
+  (generator "inkmate")
+  (generator_version "9.0")
+  (layer "F.Cu")
+  (descr "Buzzer_HNB09A03")
+  (attr through_hole)
+  (property "Reference" "REF**"
+    (at 0 -7 0)
+    (layer "F.SilkS")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (property "Value" "Buzzer_HNB09A03"
+    (at 0 7 0)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15))))
+  (pad "1" thru_hole rect
+    (at -2.5 0)
+    (size 1.8 1.8)
+    (drill 0.9)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no))
+  (pad "2" thru_hole circle
+    (at 2.5 0)
+    (size 1.8 1.8)
+    (drill 0.9)
+    (layers "*.Cu" "*.Mask")
+    (remove_unused_layers no))
+  (fp_circle
+    (center 0 0)
+    (end 4.5 0)
+    (stroke
+      (width 0.1)
+      (type solid))
+    (fill no)
+    (layer "F.Fab"))
+  (fp_circle
+    (center 0 0)
+    (end 4.5 0)
+    (stroke
+      (width 0.12)
+      (type solid))
+    (fill no)
+    (layer "F.SilkS"))
+  (fp_rect
+    (start -5 -5)
+    (end 5 5)
+    (stroke
+      (width 0.05)
+      (type solid))
+    (fill no)
+    (layer "F.CrtYd"))
+  (embedded_fonts no))

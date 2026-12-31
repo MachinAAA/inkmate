@@ -1,0 +1,1124 @@
+{
+ "C17414": {
+  "code": "C17414",
+  "model": "0805W8F1002T5E",
+  "brand": "UNI-ROYAL",
+  "package": "0805",
+  "stock": 22447600,
+  "min_buy": 100,
+  "catalog": "Chip Resistor - Surface Mount",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17414",
+  "prices": [
+   {
+    "ladder": 100,
+    "productPrice": "0.0032",
+    "usdPrice": 0.0032
+   },
+   {
+    "ladder": 1000,
+    "productPrice": "0.0024",
+    "usdPrice": 0.0024
+   },
+   {
+    "ladder": 5000,
+    "productPrice": "0.0016",
+    "usdPrice": 0.0016
+   },
+   {
+    "ladder": 10000,
+    "productPrice": "0.0014",
+    "usdPrice": 0.0014
+   }
+  ],
+  "intro": "10kΩ ±1% 125mW 0805 Thick Film Resistor",
+  "product_id": 18102
+ },
+ "C17513": {
+  "code": "C17513",
+  "model": "0805W8F1001T5E",
+  "brand": "UNI-ROYAL",
+  "package": "0805",
+  "stock": 23528300,
+  "min_buy": 100,
+  "catalog": "Chip Resistor - Surface Mount",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17513",
+  "prices": [
+   {
+    "ladder": 100,
+    "productPrice": "0.0028",
+    "usdPrice": 0.0028
+   },
+   {
+    "ladder": 1000,
+    "productPrice": "0.0021",
+    "usdPrice": 0.0021
+   },
+   {
+    "ladder": 5000,
+    "productPrice": "0.0016",
+    "usdPrice": 0.0016
+   },
+   {
+    "ladder": 10000,
+    "productPrice": "0.0014",
+    "usdPrice": 0.0014
+   }
+  ],
+  "intro": "1kΩ ±1% 125mW 0805 Thick Film Resistor",
+  "product_id": 18201
+ },
+ "C17713": {
+  "code": "C17713",
+  "model": "0805W8F4702T5E",
+  "brand": "UNI-ROYAL",
+  "package": "0805",
+  "stock": 238700,
+  "min_buy": 100,
+  "catalog": "Chip Resistor - Surface Mount",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17713",
+  "prices": [
+   {
+    "ladder": 100,
+    "productPrice": "0.0036",
+    "usdPrice": 0.0036
+   },
+   {
+    "ladder": 1000,
+    "productPrice": "0.0029",
+    "usdPrice": 0.0029
+   },
+   {
+    "ladder": 5000,
+    "productPrice": "0.0026",
+    "usdPrice": 0.0026
+   },
+   {
+    "ladder": 10000,
+    "productPrice": "0.0024",
+    "usdPrice": 0.0024
+   }
+  ],
+  "intro": "47kΩ ±1% 125mW 0805 Thick Film Resistor",
+  "product_id": 18401
+ },
+ "C17801": {
+  "code": "C17801",
+  "model": "0805W8F6802T5E",
+  "brand": "UNI-ROYAL",
+  "package": "0805",
+  "stock": 89500,
+  "min_buy": 100,
+  "catalog": "Chip Resistor - Surface Mount",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17801",
+  "prices": [
+   {
+    "ladder": 100,
+    "productPrice": "0.0028",
+    "usdPrice": 0.0028
+   },
+   {
+    "ladder": 1000,
+    "productPrice": "0.0022",
+    "usdPrice": 0.0022
+   },
+   {
+    "ladder": 5000,
+    "productPrice": "0.0018",
+    "usdPrice": 0.0018
+   },
+   {
+    "ladder": 10000,
+    "productPrice": "0.0017",
+    "usdPrice": 0.0017
+   }
+  ],
+  "intro": "68kΩ ±1% 125mW 0805 Thick Film Resistor",
+  "product_id": 18489
+ },
+ "C25295": {
+  "code": "C25295",
+  "model": "0805W8J0220T5E",
+  "brand": "UNI-ROYAL",
+  "package": "0805",
+  "stock": 36100,
+  "min_buy": 100,
+  "catalog": "Chip Resistor - Surface Mount",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25295",
+  "prices": [
+   {
+    "ladder": 100,
+    "productPrice": "0.0040",
+    "usdPrice": 0.004
+   },
+   {
+    "ladder": 1000,
+    "productPrice": "0.0031",
+    "usdPrice": 0.0031
+   },
+   {
+    "ladder": 5000,
+    "productPrice": "0.0026",
+    "usdPrice": 0.0026
+   },
+   {
+    "ladder": 10000,
+    "productPrice": "0.0024",
+    "usdPrice": 0.0024
+   }
+  ],
+  "intro": "22Ω ±5% 125mW 0805 Thick Film Resistor",
+  "product_id": 26038
+ },
+ "C17477": {
+  "code": "C17477",
+  "model": "0805W8F0000T5E",
+  "brand": "UNI-ROYAL",
+  "package": "0805",
+  "stock": 1412500,
+  "min_buy": 100,
+  "catalog": "Chip Resistor - Surface Mount",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17477",
+  "prices": [
+   {
+    "ladder": 100,
+    "productPrice": "0.0023",
+    "usdPrice": 0.0023
+   },
+   {
+    "ladder": 1000,
+    "productPrice": "0.0017",
+    "usdPrice": 0.0017
+   },
+   {
+    "ladder": 5000,
+    "productPrice": "0.0014",
+    "usdPrice": 0.0014
+   },
+   {
+    "ladder": 10000,
+    "productPrice": "0.0012",
+    "usdPrice": 0.0012
+   }
+  ],
+  "intro": "0Ω ±1% 125mW 0805 Thick Film Resistor",
+  "product_id": 18165
+ },
+ "C17627": {
+  "code": "C17627",
+  "model": "0805W8F3240T5E",
+  "brand": "UNI-ROYAL",
+  "package": "0805",
+  "stock": 4800,
+  "min_buy": 100,
+  "catalog": "Chip Resistor - Surface Mount",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17627",
+  "prices": [
+   {
+    "ladder": 100,
+    "productPrice": "0.0027",
+    "usdPrice": 0.0027
+   },
+   {
+    "ladder": 1000,
+    "productPrice": "0.0021",
+    "usdPrice": 0.0021
+   },
+   {
+    "ladder": 5000,
+    "productPrice": "0.0018",
+    "usdPrice": 0.0018
+   },
+   {
+    "ladder": 10000,
+    "productPrice": "0.0016",
+    "usdPrice": 0.0016
+   }
+  ],
+  "intro": "324Ω ±1% 125mW 0805 Thick Film Resistor",
+  "product_id": 18315
+ },
+ "C140869": {
+  "code": "C140869",
+  "model": "AC0805FR-074K7L",
+  "brand": "YAGEO",
+  "package": "0805",
+  "stock": 427900,
+  "min_buy": 100,
+  "catalog": "Chip Resistor - Surface Mount",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/3511efb0564cb1711d9237ab09d6e97b.pdf?productCode=C140869",
+  "prices": [
+   {
+    "ladder": 100,
+    "productPrice": "0.0053",
+    "usdPrice": 0.0053
+   },
+   {
+    "ladder": 1000,
+    "productPrice": "0.0040",
+    "usdPrice": 0.004
+   },
+   {
+    "ladder": 5000,
+    "productPrice": "0.0032",
+    "usdPrice": 0.0032
+   },
+   {
+    "ladder": 10000,
+    "productPrice": "0.0028",
+    "usdPrice": 0.0028
+   }
+  ],
+  "intro": "4.7kΩ 125mW 150V Thick Film Resistor ±100ppm/℃ ±1% 0805 Chip Resistor - Surface Mount RoHS",
+  "product_id": 152197
+ },
+ "C17571": {
+  "code": "C17571",
+  "model": "0805W8F2492T5E",
+  "brand": "UNI-ROYAL",
+  "package": "0805",
+  "stock": 67500,
+  "min_buy": 100,
+  "catalog": "Chip Resistor - Surface Mount",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17571",
+  "prices": [
+   {
+    "ladder": 100,
+    "productPrice": "0.0027",
+    "usdPrice": 0.0027
+   },
+   {
+    "ladder": 1000,
+    "productPrice": "0.0021",
+    "usdPrice": 0.0021
+   },
+   {
+    "ladder": 5000,
+    "productPrice": "0.0018",
+    "usdPrice": 0.0018
+   },
+   {
+    "ladder": 10000,
+    "productPrice": "0.0016",
+    "usdPrice": 0.0016
+   }
+  ],
+  "intro": "24.9kΩ ±1% 125mW 0805 Thick Film Resistor",
+  "product_id": 18259
+ },
+ "C17616": {
+  "code": "C17616",
+  "model": "0805W8F3003T5E",
+  "brand": "UNI-ROYAL",
+  "package": "0805",
+  "stock": 118400,
+  "min_buy": 100,
+  "catalog": "Chip Resistor - Surface Mount",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17616",
+  "prices": [
+   {
+    "ladder": 100,
+    "productPrice": "0.0040",
+    "usdPrice": 0.004
+   },
+   {
+    "ladder": 1000,
+    "productPrice": "0.0031",
+    "usdPrice": 0.0031
+   },
+   {
+    "ladder": 5000,
+    "productPrice": "0.0026",
+    "usdPrice": 0.0026
+   },
+   {
+    "ladder": 10000,
+    "productPrice": "0.0023",
+    "usdPrice": 0.0023
+   }
+  ],
+  "intro": "300kΩ ±1% 125mW 0805 Thick Film Resistor",
+  "product_id": 18304
+ },
+ "C17639": {
+  "code": "C17639",
+  "model": "0805W8F3480T5E",
+  "brand": "UNI-ROYAL",
+  "package": "0805",
+  "stock": 0,
+  "min_buy": 100,
+  "catalog": "Chip Resistor - Surface Mount",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17639",
+  "prices": [
+   {
+    "ladder": 100,
+    "productPrice": "0.0018",
+    "usdPrice": 0.0018
+   },
+   {
+    "ladder": 1000,
+    "productPrice": "0.0014",
+    "usdPrice": 0.0014
+   },
+   {
+    "ladder": 5000,
+    "productPrice": "0.0012",
+    "usdPrice": 0.0012
+   },
+   {
+    "ladder": 10000,
+    "productPrice": "0.0010",
+    "usdPrice": 0.001
+   }
+  ],
+  "intro": "348Ω ±1% 125mW 0805 Thick Film Resistor",
+  "product_id": 18327
+ },
+ "C49678": {
+  "code": "C49678",
+  "model": "CC0805KRX7R9BB104",
+  "brand": "YAGEO",
+  "package": "0805",
+  "stock": 274550,
+  "min_buy": 50,
+  "catalog": "Ceramic Capacitors",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C49678",
+  "prices": [
+   {
+    "ladder": 50,
+    "productPrice": "0.0123",
+    "usdPrice": 0.0123
+   },
+   {
+    "ladder": 500,
+    "productPrice": "0.0081",
+    "usdPrice": 0.0081
+   },
+   {
+    "ladder": 1500,
+    "productPrice": "0.0063",
+    "usdPrice": 0.0063
+   },
+   {
+    "ladder": 4000,
+    "productPrice": "0.0049",
+    "usdPrice": 0.0049
+   }
+  ],
+  "intro": "100nF ±10% 50V Ceramic Capacitor X7R 0805",
+  "product_id": 50686
+ },
+ "C15850": {
+  "code": "C15850",
+  "model": "CL21A106KAYNNNE",
+  "brand": "Samsung Electro-Mechanics",
+  "package": "0805",
+  "stock": 1405960,
+  "min_buy": 20,
+  "catalog": "Ceramic Capacitors",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C15850",
+  "prices": [
+   {
+    "ladder": 20,
+    "productPrice": "0.0194",
+    "usdPrice": 0.0194
+   },
+   {
+    "ladder": 200,
+    "productPrice": "0.0147",
+    "usdPrice": 0.0147
+   },
+   {
+    "ladder": 600,
+    "productPrice": "0.0126",
+    "usdPrice": 0.0126
+   },
+   {
+    "ladder": 2000,
+    "productPrice": "0.0110",
+    "usdPrice": 0.011
+   }
+  ],
+  "intro": "10uF ±10% 25V Ceramic Capacitor X5R 0805",
+  "product_id": 16532
+ },
+ "C84715": {
+  "code": "C84715",
+  "model": "CL21B103KBCNNNC",
+  "brand": "Samsung Electro-Mechanics",
+  "package": "0805",
+  "stock": 18050,
+  "min_buy": 50,
+  "catalog": "Ceramic Capacitors",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/3e536407aa6d4e74ab8fe4c16f481a4b.pdf?productCode=C84715",
+  "prices": [
+   {
+    "ladder": 50,
+    "productPrice": "0.0154",
+    "usdPrice": 0.0154
+   },
+   {
+    "ladder": 500,
+    "productPrice": "0.0123",
+    "usdPrice": 0.0123
+   },
+   {
+    "ladder": 1500,
+    "productPrice": "0.0105",
+    "usdPrice": 0.0105
+   },
+   {
+    "ladder": 4000,
+    "productPrice": "0.0090",
+    "usdPrice": 0.009
+   }
+  ],
+  "intro": "10nF ±10% 50V Ceramic Capacitor X7R 0805",
+  "product_id": 85886
+ },
+ "C28323": {
+  "code": "C28323",
+  "model": "CL21B105KBFNNNE",
+  "brand": "Samsung Electro-Mechanics",
+  "package": "0805",
+  "stock": 121600,
+  "min_buy": 10,
+  "catalog": "Ceramic Capacitors",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C28323",
+  "prices": [
+   {
+    "ladder": 10,
+    "productPrice": "0.0165",
+    "usdPrice": 0.0165
+   },
+   {
+    "ladder": 100,
+    "productPrice": "0.0124",
+    "usdPrice": 0.0124
+   },
+   {
+    "ladder": 300,
+    "productPrice": "0.0106",
+    "usdPrice": 0.0106
+   },
+   {
+    "ladder": 2000,
+    "productPrice": "0.0092",
+    "usdPrice": 0.0092
+   }
+  ],
+  "intro": "1uF ±10% 50V Ceramic Capacitor X7R 0805",
+  "product_id": 29074
+ },
+ "C15127": {
+  "code": "C15127",
+  "model": "AO3401A",
+  "brand": "AOS",
+  "package": "SOT-23",
+  "stock": 879760,
+  "min_buy": 5,
+  "catalog": "Single FETs, MOSFETs",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/fee353dd1e9e0bc90b295f14f381aa4c.pdf?productCode=C15127",
+  "prices": [
+   {
+    "ladder": 5,
+    "productPrice": "0.0795",
+    "usdPrice": 0.0795
+   },
+   {
+    "ladder": 50,
+    "productPrice": "0.0627",
+    "usdPrice": 0.0627
+   },
+   {
+    "ladder": 150,
+    "productPrice": "0.0541",
+    "usdPrice": 0.0541
+   },
+   {
+    "ladder": 500,
+    "productPrice": "0.0469",
+    "usdPrice": 0.0469
+   }
+  ],
+  "intro": "30V 4A Surface Mount SOT-23",
+  "product_id": 15801
+ },
+ "C20526": {
+  "code": "C20526",
+  "model": "MMBT3904(RANGE:100-300)",
+  "brand": "JSCJ",
+  "package": "SOT-23",
+  "stock": 2438000,
+  "min_buy": 50,
+  "catalog": "Single Bipolar Transistors",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/9335632bcfa83df8351353eab379720e.pdf?productCode=C20526",
+  "prices": [
+   {
+    "ladder": 50,
+    "productPrice": "0.0102",
+    "usdPrice": 0.0102
+   },
+   {
+    "ladder": 500,
+    "productPrice": "0.0078",
+    "usdPrice": 0.0078
+   },
+   {
+    "ladder": 3000,
+    "productPrice": "0.0067",
+    "usdPrice": 0.0067
+   },
+   {
+    "ladder": 6000,
+    "productPrice": "0.0059",
+    "usdPrice": 0.0059
+   }
+  ],
+  "intro": "Bipolar (BJT) Transistor NPN 40V 200mA 300MHz 200mW Surface Mount SOT-23",
+  "product_id": 21237
+ },
+ "C2480": {
+  "code": "C2480",
+  "model": "SS14",
+  "brand": "MDD(Microdiode Semiconductor)",
+  "package": "SMA(DO-214AC)",
+  "stock": 1845800,
+  "min_buy": 50,
+  "catalog": "Single Diodes",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/9977bb85cd7e349115b7bcb7054cfa0d.pdf?productCode=C2480",
+  "prices": [
+   {
+    "ladder": 50,
+    "productPrice": "0.0192",
+    "usdPrice": 0.0192
+   },
+   {
+    "ladder": 500,
+    "productPrice": "0.0153",
+    "usdPrice": 0.0153
+   },
+   {
+    "ladder": 1500,
+    "productPrice": "0.0135",
+    "usdPrice": 0.0135
+   },
+   {
+    "ladder": 5000,
+    "productPrice": "0.0097",
+    "usdPrice": 0.0097
+   }
+  ],
+  "intro": "Diode Independent 40V 1A Surface Mount SMA(DO-214AC)",
+  "product_id": 2857
+ },
+ "C81598": {
+  "code": "C81598",
+  "model": "1N4148W",
+  "brand": "ST(Semtech)",
+  "package": "SOD-123",
+  "stock": 1043100,
+  "min_buy": 50,
+  "catalog": "Single Diodes",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/8abd7fc00ebe41ffb03ad1383c10753b.pdf?productCode=C81598",
+  "prices": [
+   {
+    "ladder": 50,
+    "productPrice": "0.0124",
+    "usdPrice": 0.0124
+   },
+   {
+    "ladder": 500,
+    "productPrice": "0.0098",
+    "usdPrice": 0.0098
+   },
+   {
+    "ladder": 3000,
+    "productPrice": "0.0075",
+    "usdPrice": 0.0075
+   },
+   {
+    "ladder": 6000,
+    "productPrice": "0.0066",
+    "usdPrice": 0.0066
+   }
+  ],
+  "intro": "Diode Independent 75V 150mA Surface Mount SOD-123",
+  "product_id": 82750
+ },
+ "C2687116": {
+  "code": "C2687116",
+  "model": "USBLC6-2SC6",
+  "brand": "UMW",
+  "package": "SOT-23-6",
+  "stock": 142430,
+  "min_buy": 10,
+  "catalog": "TVS Diodes",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/cb339b3dae40ca0f3986b4e9f6690755.pdf?productCode=C2687116",
+  "prices": [
+   {
+    "ladder": 10,
+    "productPrice": "0.0482",
+    "usdPrice": 0.0482
+   },
+   {
+    "ladder": 100,
+    "productPrice": "0.0388",
+    "usdPrice": 0.0388
+   },
+   {
+    "ladder": 300,
+    "productPrice": "0.0340",
+    "usdPrice": 0.034
+   },
+   {
+    "ladder": 3000,
+    "productPrice": "0.0247",
+    "usdPrice": 0.0247
+   }
+  ],
+  "intro": "15VC Clamp ESD DIODE SOT-23-6",
+  "product_id": 2790619
+ },
+ "C173752": {
+  "code": "C173752",
+  "model": "S2B-PH-K-S(LF)(SN)",
+  "brand": "JST",
+  "package": "Through Hole,Right Angle,P=2mm",
+  "stock": 102760,
+  "min_buy": 20,
+  "catalog": "Headers, Male Pins",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/6c6fce4367275d84ec6a99bf09f1250f.pdf?productCode=C173752",
+  "prices": [
+   {
+    "ladder": 20,
+    "productPrice": "0.0401",
+    "usdPrice": 0.0401
+   },
+   {
+    "ladder": 200,
+    "productPrice": "0.0321",
+    "usdPrice": 0.0321
+   },
+   {
+    "ladder": 1000,
+    "productPrice": "0.0276",
+    "usdPrice": 0.0276
+   },
+   {
+    "ladder": 2000,
+    "productPrice": "0.0250",
+    "usdPrice": 0.025
+   }
+  ],
+  "intro": "Connector Header 2 position 2mm Pitch 2A Right Angle -25℃~+85℃",
+  "product_id": 185142
+ },
+ "C93157": {
+  "code": "C93157",
+  "model": "B3F-1000",
+  "brand": "OMRON",
+  "package": "Through Hole-4P,6x6mm",
+  "stock": 10130,
+  "min_buy": 5,
+  "catalog": "Tactile Switches",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/9be52e592702e0fadbb2cd2dc347ed83.pdf?productCode=C93157",
+  "prices": [
+   {
+    "ladder": 5,
+    "productPrice": "0.0978",
+    "usdPrice": 0.0978
+   },
+   {
+    "ladder": 50,
+    "productPrice": "0.0763",
+    "usdPrice": 0.0763
+   },
+   {
+    "ladder": 200,
+    "productPrice": "0.0656",
+    "usdPrice": 0.0656
+   },
+   {
+    "ladder": 500,
+    "productPrice": "0.0575",
+    "usdPrice": 0.0575
+   }
+  ],
+  "intro": "Tactile Switch SPST 4.3mm 6mm x 6mm",
+  "product_id": 94352
+ },
+ "C726009": {
+  "code": "C726009",
+  "model": "B3F-1025",
+  "brand": "OMRON",
+  "package": "Through Hole-4P,6x6mm",
+  "stock": 1950,
+  "min_buy": 5,
+  "catalog": "Tactile Switches",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/9be52e592702e0fadbb2cd2dc347ed83.pdf?productCode=C726009",
+  "prices": [
+   {
+    "ladder": 5,
+    "productPrice": "0.2116",
+    "usdPrice": 0.2116
+   },
+   {
+    "ladder": 50,
+    "productPrice": "0.1750",
+    "usdPrice": 0.175
+   },
+   {
+    "ladder": 200,
+    "productPrice": "0.1593",
+    "usdPrice": 0.1593
+   },
+   {
+    "ladder": 500,
+    "productPrice": "0.1397",
+    "usdPrice": 0.1397
+   }
+  ],
+  "intro": "Tactile Switch SPST 2.55N 5mm PC Pin 6mm x 6mm Through Hole",
+  "product_id": 772668
+ },
+ "C470737": {
+  "code": "C470737",
+  "model": "EC11N1524403",
+  "brand": "ALPSALPINE",
+  "package": "Through Hole",
+  "stock": 0,
+  "min_buy": 1,
+  "catalog": "DIP Switches",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/df84d275ff713f93a7d93396fef04ce5.pdf?productCode=C470737",
+  "prices": [
+   {
+    "ladder": 1,
+    "productPrice": "3.1402",
+    "usdPrice": 3.1402
+   },
+   {
+    "ladder": 10,
+    "productPrice": "2.6897",
+    "usdPrice": 2.6897
+   },
+   {
+    "ladder": 30,
+    "productPrice": "2.4082",
+    "usdPrice": 2.4082
+   },
+   {
+    "ladder": 120,
+    "productPrice": "1.9593",
+    "usdPrice": 1.9593
+   }
+  ],
+  "intro": "10mA Through Hole DIP Switches ",
+  "product_id": 476817
+ },
+ "C55111288": {
+  "code": "C55111288",
+  "model": "YZ71315090P-01",
+  "brand": "Xinyangze",
+  "package": "-",
+  "stock": 100,
+  "min_buy": 1,
+  "catalog": "Contacts, Spring Loaded (Pogo Pins), and Pressure",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/cde0ae5911ed65e2d991f881ea15dfed.pdf?productCode=C55111288",
+  "prices": [
+   {
+    "ladder": 1,
+    "productPrice": "0.6836",
+    "usdPrice": 0.6836
+   },
+   {
+    "ladder": 10,
+    "productPrice": "0.5540",
+    "usdPrice": 0.554
+   },
+   {
+    "ladder": 30,
+    "productPrice": "0.4892",
+    "usdPrice": 0.4892
+   },
+   {
+    "ladder": 300,
+    "productPrice": "0.4244",
+    "usdPrice": 0.4244
+   }
+  ],
+  "intro": "12V 9mm Pogo Pin 1P 50mΩ 10,000 cycles 6mm 1A Contacts, Spring Loaded (Pogo Pins), and Pressure ",
+  "product_id": 58798057
+ },
+ "C165948": {
+  "code": "C165948",
+  "model": "TYPE-C-31-M-12",
+  "brand": "Korean Hroparts Elec",
+  "package": "SMD",
+  "stock": 124955,
+  "min_buy": 5,
+  "catalog": "USB, DVI, HDMI Connector Assemblies",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/9e56b777c022540fcce7c7f67825f55e.pdf?productCode=C165948",
+  "prices": [
+   {
+    "ladder": 5,
+    "productPrice": "0.1888",
+    "usdPrice": 0.1888
+   },
+   {
+    "ladder": 50,
+    "productPrice": "0.1490",
+    "usdPrice": 0.149
+   },
+   {
+    "ladder": 150,
+    "productPrice": "0.1296",
+    "usdPrice": 0.1296
+   },
+   {
+    "ladder": 1000,
+    "productPrice": "0.1051",
+    "usdPrice": 0.1051
+   }
+  ],
+  "intro": "USB-C (USB TYPE-C) Receptacle Connector 16 Position Surface Mount",
+  "product_id": 177331
+ },
+ "C341092": {
+  "code": "C341092",
+  "model": "HYC77-TF09-200",
+  "brand": "HOAUC",
+  "package": "SMD",
+  "stock": 10820,
+  "min_buy": 5,
+  "catalog": "PC Card Sockets",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/ebeb25acea1bc6a175140dacad53afbb.pdf?productCode=C341092",
+  "prices": [
+   {
+    "ladder": 5,
+    "productPrice": "0.1391",
+    "usdPrice": 0.1391
+   },
+   {
+    "ladder": 50,
+    "productPrice": "0.1114",
+    "usdPrice": 0.1114
+   },
+   {
+    "ladder": 150,
+    "productPrice": "0.0976",
+    "usdPrice": 0.0976
+   },
+   {
+    "ladder": 1000,
+    "productPrice": "0.0873",
+    "usdPrice": 0.0873
+   }
+  ],
+  "intro": "Micro SD card (TF card) Connector and Ejector Push-Push Surface Mount",
+  "product_id": 318320
+ },
+ "C96102": {
+  "code": "C96102",
+  "model": "HNB09A03",
+  "brand": "Huaneng",
+  "package": "Through Hole,D=9mm",
+  "stock": 125875,
+  "min_buy": 5,
+  "catalog": "Alarms, Buzzers, and Sirens",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/9deb25ac1a0a906f04b20d025c2f0c7c.pdf?productCode=C96102",
+  "prices": [
+   {
+    "ladder": 5,
+    "productPrice": "0.2299",
+    "usdPrice": 0.2299
+   },
+   {
+    "ladder": 50,
+    "productPrice": "0.1800",
+    "usdPrice": 0.18
+   },
+   {
+    "ladder": 150,
+    "productPrice": "0.1412",
+    "usdPrice": 0.1412
+   },
+   {
+    "ladder": 500,
+    "productPrice": "0.1195",
+    "usdPrice": 0.1195
+   }
+  ],
+  "intro": "Buzzers Active Buzzer (Built-in Driving Circuit) Magnetic 1.5V~4.5V 30mA 3kHz 85dB Through Hole,D=9mm",
+  "product_id": 97306
+ },
+ "C2913201": {
+  "code": "C2913201",
+  "model": "ESP32-S3-WROOM-1-N8R8",
+  "brand": "ESPRESSIF",
+  "package": "SMD,25.5x18mm",
+  "stock": 8587,
+  "min_buy": 1,
+  "catalog": "RF Transceiver Modules and Modems",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/24a44651a4767a6582addcdaa9cab2ca.pdf?productCode=C2913201",
+  "prices": [
+   {
+    "ladder": 1,
+    "productPrice": "5.1795",
+    "usdPrice": 5.1795
+   },
+   {
+    "ladder": 10,
+    "productPrice": "4.5112",
+    "usdPrice": 4.5112
+   },
+   {
+    "ladder": 30,
+    "productPrice": "4.1713",
+    "usdPrice": 4.1713
+   },
+   {
+    "ladder": 100,
+    "productPrice": "3.7159",
+    "usdPrice": 3.7159
+   }
+  ],
+  "intro": "2.4GHz ESP32-S3R8 On-board PCB Antenna -104.5dBm SMD,25.5x18mm RF Transceiver Modules and Modems RoHS",
+  "product_id": 3198299
+ },
+ "C84681": {
+  "code": "C84681",
+  "model": "CH340C",
+  "brand": "WCH",
+  "package": "SOP-16",
+  "stock": 44609,
+  "min_buy": 1,
+  "catalog": "Interface Controllers",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/e2f14e51aaa60c793f1f0cbc8a5d5faa.pdf?productCode=C84681",
+  "prices": [
+   {
+    "ladder": 1,
+    "productPrice": "0.5469",
+    "usdPrice": 0.5469
+   },
+   {
+    "ladder": 10,
+    "productPrice": "0.4566",
+    "usdPrice": 0.4566
+   },
+   {
+    "ladder": 50,
+    "productPrice": "0.3893",
+    "usdPrice": 0.3893
+   },
+   {
+    "ladder": 100,
+    "productPrice": "0.3351",
+    "usdPrice": 0.3351
+   }
+  ],
+  "intro": "Transceiver 2Mbps USB 2.0 SOP-16 Interface Controllers RoHS",
+  "product_id": 85852
+ },
+ "C16581": {
+  "code": "C16581",
+  "model": "TP4056-42-ESOP8",
+  "brand": "TOP POWER ASIC",
+  "package": "ESOP-8",
+  "stock": 84225,
+  "min_buy": 5,
+  "catalog": "Battery Management",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/d328ee101cbb1f3719611cd61db479c2.pdf?productCode=C16581",
+  "prices": [
+   {
+    "ladder": 5,
+    "productPrice": "0.1848",
+    "usdPrice": 0.1848
+   },
+   {
+    "ladder": 50,
+    "productPrice": "0.1459",
+    "usdPrice": 0.1459
+   },
+   {
+    "ladder": 150,
+    "productPrice": "0.1270",
+    "usdPrice": 0.127
+   },
+   {
+    "ladder": 500,
+    "productPrice": "0.1100",
+    "usdPrice": 0.11
+   }
+  ],
+  "intro": "Lithium Battery 1A ESOP-8 Battery Management RoHS",
+  "product_id": 17264
+ },
+ "C82942": {
+  "code": "C82942",
+  "model": "ME6211C33M5G-N",
+  "brand": "MICRONE",
+  "package": "SOT-23-5",
+  "stock": 106950,
+  "min_buy": 10,
+  "catalog": "Voltage Regulators - Linear, Low Drop Out (LDO) Regulators",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/d15331d096a848ac81a26b001a32d4e3.pdf?productCode=C82942",
+  "prices": [
+   {
+    "ladder": 10,
+    "productPrice": "0.0542",
+    "usdPrice": 0.0542
+   },
+   {
+    "ladder": 100,
+    "productPrice": "0.0424",
+    "usdPrice": 0.0424
+   },
+   {
+    "ladder": 300,
+    "productPrice": "0.0363",
+    "usdPrice": 0.0363
+   },
+   {
+    "ladder": 3000,
+    "productPrice": "0.0313",
+    "usdPrice": 0.0313
+   }
+  ],
+  "intro": "3.3V Positive Fixed SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators RoHS",
+  "product_id": 84106
+ },
+ "C22355741": {
+  "code": "C22355741",
+  "model": "SS-12D00-G3",
+  "brand": "SOFNG",
+  "package": "Through Hole-3P,8.8x3.9mm",
+  "stock": 16161,
+  "min_buy": 1,
+  "catalog": "Slide Switches",
+  "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/7357551f1ab94cd5763cc9d7033faef8.pdf?productCode=C22355741",
+  "prices": [
+   {
+    "ladder": 1,
+    "productPrice": "0.0476",
+    "usdPrice": 0.0476
+   },
+   {
+    "ladder": 10,
+    "productPrice": "0.0381",
+    "usdPrice": 0.0381
+   },
+   {
+    "ladder": 30,
+    "productPrice": "0.0334",
+    "usdPrice": 0.0334
+   },
+   {
+    "ladder": 100,
+    "productPrice": "0.0298",
+    "usdPrice": 0.0298
+   }
+  ],
+  "intro": "500mA Through Hole SPDT 24V Black Through Hole-3P,8.8x3.9mm Slide Switches RoHS",
+  "product_id": 23787622
+ }
+}

@@ -1,0 +1,1 @@
+import sys, pcbnew; fp = pcbnew.FootprintLoad(sys.argv[1], "T"); print("YES" if fp else "NO")

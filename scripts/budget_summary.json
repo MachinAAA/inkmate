@@ -1,0 +1,13 @@
+{
+ "mb_th": 76.61,
+ "dk_th": 21.44,
+ "mb_moq": 170.68,
+ "dk_moq": 31.9,
+ "ext_cost_excl_pcb": 136.1,
+ "total_theory_free_pcb": 234.15,
+ "total_moq_free_pcb": 338.68,
+ "paid_pcb_est_range": [
+  20,
+  40
+ ]
+}

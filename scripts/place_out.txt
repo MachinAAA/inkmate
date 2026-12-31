@@ -1,0 +1,40 @@
+[mainboard] seed=1 phase1 after 36 steps conflicts=0 t=15.4s
+[mainboard] pass 0 moves=33
+[mainboard] pass 1 moves=23
+[mainboard] pass 2 moves=13
+[mainboard] pass 3 moves=8
+[mainboard] pass 4 moves=5
+[mainboard] pass 5 moves=2
+[mainboard] pass 6 moves=2
+[mainboard] VERIFY min SMD-SMD pad gap=0.300mm, min body gap=0.159mm, min SMD-fixed gap=0.700mm
+[mainboard] seed=2 phase1 after 34 steps conflicts=0 t=0.0s
+[mainboard] pass 0 moves=38
+[mainboard] pass 1 moves=17
+[mainboard] pass 2 moves=8
+[mainboard] pass 3 moves=9
+[mainboard] pass 4 moves=10
+[mainboard] pass 5 moves=8
+[mainboard] pass 6 moves=2
+[mainboard] VERIFY min SMD-SMD pad gap=0.300mm, min body gap=0.218mm, min SMD-fixed gap=0.690mm
+[mainboard] multi-start got 2 successes, best HPWL sum=2055.7
+[mainboard] WROTE 53 placements successfully.
+[dock] seed=1 phase1 after 0 steps conflicts=0 t=5.8s
+[dock] pass 0 moves=3
+[dock] pass 1 moves=2
+[dock] pass 2 moves=1
+[dock] pass 3 moves=0
+[dock] pass 4 moves=0
+[dock] pass 5 moves=0
+[dock] pass 6 moves=0
+[dock] VERIFY min SMD-SMD pad gap=1.600mm, min body gap=1.159mm, min SMD-fixed gap=0.730mm
+[dock] seed=2 phase1 after 0 steps conflicts=0 t=0.0s
+[dock] pass 0 moves=3
+[dock] pass 1 moves=2
+[dock] pass 2 moves=1
+[dock] pass 3 moves=1
+[dock] pass 4 moves=1
+[dock] pass 5 moves=0
+[dock] pass 6 moves=0
+[dock] VERIFY min SMD-SMD pad gap=1.800mm, min body gap=1.800mm, min SMD-fixed gap=0.730mm
+[dock] multi-start got 2 successes, best HPWL sum=142.2
+[dock] WROTE 3 placements successfully.

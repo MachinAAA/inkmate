@@ -1,0 +1,14 @@
+.tools/
+.venv/
+.workbuddy/
+.research/
+logs/
+en/
+firmware/.pio/
+pc_app/build/
+__pycache__/
+.pytest_cache/
+*.pyc
+InkMate_完整打样生产包.zip
+scripts/*.kicad_pcb
+scripts/*.pcb

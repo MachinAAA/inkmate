@@ -1,0 +1,23 @@
+Adding duplicate image handler for 'PNG file'
+Adding duplicate image handler for 'JPEG file'
+Adding duplicate image handler for 'TIFF file'
+Adding duplicate image handler for 'GIF file'
+Adding duplicate image handler for 'PNM file'
+Adding duplicate image handler for 'PCX file'
+Adding duplicate image handler for 'IFF file'
+Adding duplicate image handler for 'Windows icon file'
+Adding duplicate image handler for 'Windows cursor file'
+Adding duplicate image handler for 'Windows animated cursor file'
+Adding duplicate image handler for 'TGA file'
+Adding duplicate image handler for 'XPM file'
+target pair: 走线 [/STDBY_RAW] (B.Cu), 长度: 5.0353 mm (58.0858, 117.274) <-> 走线 [/STDBY_RAW] (B.Cu), 长度: 4.3998 mm (61.1969, 85.6845)
+Traceback (most recent call last):
+  File "d:\prowork\2026-12-29-20-39-26\scripts\geo_bridge.py", line 522, in <module>
+    main()
+  File "d:\prowork\2026-12-29-20-39-26\scripts\geo_bridge.py", line 508, in main
+    res = solve_bridge(world, pos0, desc_layers(it0['description']), pos1, desc_layers(it1['description']), nc)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\prowork\2026-12-29-20-39-26\scripts\geo_bridge.py", line 411, in solve_bridge
+    if nn in closed or nn in goal_set_not_ok(nn):
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: argument of type 'bool' is not iterable

@@ -1,0 +1,8 @@
+(sym_lib_table
+  (version 7)
+  (lib
+    (name "InkMate")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/../lib/InkMate.kicad_sym")
+    (options "")
+    (descr "InkMate symbols")))

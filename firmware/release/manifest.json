@@ -1,0 +1,23 @@
+{
+  "version": "InkMate-1.0",
+  "chip": "esp32s3",
+  "flash_size": "8MB",
+  "flash_mode": "dio/qio (QIO hardware, esptool -fm dio works for boot, or keep -fm qio)",
+  "flash_freq": "80m",
+  "baud": 460800,
+  "segments": {
+    "0x0": "bootloader.bin",
+    "0x8000": "partitions.bin",
+    "0xe000": "boot_app0.bin",
+    "0x10000": "firmware.bin"
+  },
+  "merged_file": "inkmate_merged_8mb.bin",
+  "merged_bytes": 928608,
+  "sha256": {
+    "bootloader.bin": "1776e4dd896a69d0a5c2e79957b0e2a88aa4129b1381d6478683515a1f6af343",
+    "partitions.bin": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c",
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "firmware.bin": "849d99a569c4448ecb291159ef5255033775cc491f6325b8b899b7a1c78a669e"
+  },
+  "sha256_merged": "7cac48f1178d5cc53f65e6efdb8c990de094040ac274cea071f52b131704a0a8"
+}

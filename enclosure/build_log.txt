@@ -1,0 +1,7 @@
+=== Interference summary ===
+Body part-vs-component overlaps (>0.02mm^3): 0 []
+Shell pair overlaps: []
+Dock overlaps: []
+Min wall thickness (mm): 1.55
+Dock W0_z (table contact): 4.893 Type-C plug min Z above table (mm): 8.12
+Saved preview PNGs to enclosure/

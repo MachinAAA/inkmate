@@ -1,0 +1,843 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-31T19:14:28+0800",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.9",
+    "schematic_parity": [],
+    "source": "mainboard.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 LED1",
+                    "pos": {
+                        "x": 132.0,
+                        "y": 70.0
+                    },
+                    "uuid": "03d8cbfe-c3d9-4a14-bcee-30ac737ce377"
+                },
+                {
+                    "description": "封装 MH5",
+                    "pos": {
+                        "x": 137.6,
+                        "y": 74.45
+                    },
+                    "uuid": "7bab0b34-4ac0-4464-9f99-09d1e661b554"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 R26",
+                    "pos": {
+                        "x": 111.7,
+                        "y": 91.8
+                    },
+                    "uuid": "07cb923a-529c-4f97-8833-3ed3b1b573aa"
+                },
+                {
+                    "description": "封装 R7",
+                    "pos": {
+                        "x": 115.2,
+                        "y": 91.8
+                    },
+                    "uuid": "2902aade-7f99-444d-9076-ca53cdd32777"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 R1",
+                    "pos": {
+                        "x": 71.3,
+                        "y": 88.7
+                    },
+                    "uuid": "09da596b-55ac-4e31-b57a-1913a580e6d4"
+                },
+                {
+                    "description": "封装 Q2",
+                    "pos": {
+                        "x": 70.5,
+                        "y": 92.2
+                    },
+                    "uuid": "c231d55c-b87c-4706-868d-6355e6c07c91"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 J1",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 96.5
+                    },
+                    "uuid": "0d378b63-2375-4d98-b54c-265f290e748d"
+                },
+                {
+                    "description": "封装 J2",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 86.0
+                    },
+                    "uuid": "b65737c8-b9ec-4891-980d-799a8e1b9efd"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 J1",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 96.5
+                    },
+                    "uuid": "0d378b63-2375-4d98-b54c-265f290e748d"
+                },
+                {
+                    "description": "封装 R22",
+                    "pos": {
+                        "x": 115.7,
+                        "y": 104.8
+                    },
+                    "uuid": "c11ac480-a6df-4c5a-8fd0-1de943b2fb5f"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 J1",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 96.5
+                    },
+                    "uuid": "0d378b63-2375-4d98-b54c-265f290e748d"
+                },
+                {
+                    "description": "封装 R6",
+                    "pos": {
+                        "x": 115.7,
+                        "y": 98.3
+                    },
+                    "uuid": "e47f1321-5fa1-4b48-bbba-44ab85fbe6ad"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 LED2",
+                    "pos": {
+                        "x": 54.5,
+                        "y": 124.6
+                    },
+                    "uuid": "11090212-6051-4ca1-851e-1a8f228b8e98"
+                },
+                {
+                    "description": "封装 SW1",
+                    "pos": {
+                        "x": 54.2,
+                        "y": 117.0
+                    },
+                    "uuid": "272b19e6-ac48-450c-b998-14db715232eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 J6",
+                    "pos": {
+                        "x": 131.3,
+                        "y": 115.81
+                    },
+                    "uuid": "1f107e6c-118d-4184-811e-03032b20eb6c"
+                },
+                {
+                    "description": "封装 J4",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 129.0
+                    },
+                    "uuid": "685241f8-56ef-444b-90f7-8723c074448f"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 J6",
+                    "pos": {
+                        "x": 131.3,
+                        "y": 115.81
+                    },
+                    "uuid": "1f107e6c-118d-4184-811e-03032b20eb6c"
+                },
+                {
+                    "description": "封装 R20",
+                    "pos": {
+                        "x": 129.8,
+                        "y": 112.7
+                    },
+                    "uuid": "7f1c4f3c-2a80-468b-af7a-9004cd4fddc2"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 J6",
+                    "pos": {
+                        "x": 131.3,
+                        "y": 115.81
+                    },
+                    "uuid": "1f107e6c-118d-4184-811e-03032b20eb6c"
+                },
+                {
+                    "description": "封装 MH6",
+                    "pos": {
+                        "x": 137.6,
+                        "y": 107.55
+                    },
+                    "uuid": "b1a13860-d702-4a4d-8d9b-db4f519b75e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 J6",
+                    "pos": {
+                        "x": 131.3,
+                        "y": 115.81
+                    },
+                    "uuid": "1f107e6c-118d-4184-811e-03032b20eb6c"
+                },
+                {
+                    "description": "封装 BZ1",
+                    "pos": {
+                        "x": 145.3,
+                        "y": 106.2
+                    },
+                    "uuid": "c7fdf2fb-8cd5-4f45-9987-e323f0be1bac"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 J6",
+                    "pos": {
+                        "x": 131.3,
+                        "y": 115.81
+                    },
+                    "uuid": "1f107e6c-118d-4184-811e-03032b20eb6c"
+                },
+                {
+                    "description": "封装 MH3",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 129.0
+                    },
+                    "uuid": "ed0f1c17-0400-4c13-8c09-d33a1ac89f3a"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 U3",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 80.5
+                    },
+                    "uuid": "1f8a1860-3504-4fe2-bb0a-50ed8c2d15e0"
+                },
+                {
+                    "description": "封装 J9",
+                    "pos": {
+                        "x": 66.5,
+                        "y": 78.5
+                    },
+                    "uuid": "966d9a16-e9a2-418f-8db8-ccd7eea08388"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 U3",
+                    "pos": {
+                        "x": 62.5,
+                        "y": 80.5
+                    },
+                    "uuid": "1f8a1860-3504-4fe2-bb0a-50ed8c2d15e0"
+                },
+                {
+                    "description": "封装 J10",
+                    "pos": {
+                        "x": 66.5,
+                        "y": 83.5
+                    },
+                    "uuid": "d70ea77b-a2ec-482e-9a8f-7ba6fe15c2ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 R7",
+                    "pos": {
+                        "x": 115.2,
+                        "y": 91.8
+                    },
+                    "uuid": "2902aade-7f99-444d-9076-ca53cdd32777"
+                },
+                {
+                    "description": "封装 J2",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 86.0
+                    },
+                    "uuid": "b65737c8-b9ec-4891-980d-799a8e1b9efd"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 Q1",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 75.0
+                    },
+                    "uuid": "4675768b-cf63-4e7d-963f-27a5c7f69c5e"
+                },
+                {
+                    "description": "封装 D1",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 80.0
+                    },
+                    "uuid": "5f16d718-b3ca-4bf0-9f7f-dc74c77adac9"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 R13",
+                    "pos": {
+                        "x": 95.2,
+                        "y": 92.3
+                    },
+                    "uuid": "479c45b0-cead-4cc6-8e3e-0b785134c7a0"
+                },
+                {
+                    "description": "封装 C21",
+                    "pos": {
+                        "x": 95.3,
+                        "y": 90.4
+                    },
+                    "uuid": "a8aa5a4f-cd3c-43fc-bef6-8f92d8807578"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 R10",
+                    "pos": {
+                        "x": 57.8,
+                        "y": 121.7
+                    },
+                    "uuid": "496534aa-5edd-44b1-ab6c-65b08c543c5d"
+                },
+                {
+                    "description": "封装 R15",
+                    "pos": {
+                        "x": 58.3,
+                        "y": 125.2
+                    },
+                    "uuid": "5d9146c3-263d-48c3-b645-9fb8ecc10444"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 R10",
+                    "pos": {
+                        "x": 57.8,
+                        "y": 121.7
+                    },
+                    "uuid": "496534aa-5edd-44b1-ab6c-65b08c543c5d"
+                },
+                {
+                    "description": "封装 R9",
+                    "pos": {
+                        "x": 58.3,
+                        "y": 118.2
+                    },
+                    "uuid": "9ce37e02-677a-443a-bc90-561e8232f6b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 R17",
+                    "pos": {
+                        "x": 81.7,
+                        "y": 89.8
+                    },
+                    "uuid": "4978204b-ceaf-424b-af01-5daee794de91"
+                },
+                {
+                    "description": "封装 C13",
+                    "pos": {
+                        "x": 85.3,
+                        "y": 89.9
+                    },
+                    "uuid": "606c15a2-539e-4b2a-a9d2-b1db52232a95"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 R4",
+                    "pos": {
+                        "x": 117.8,
+                        "y": 82.7
+                    },
+                    "uuid": "4a2c7250-052b-4830-9101-1279de4af239"
+                },
+                {
+                    "description": "封装 J2",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 86.0
+                    },
+                    "uuid": "b65737c8-b9ec-4891-980d-799a8e1b9efd"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 R21",
+                    "pos": {
+                        "x": 127.8,
+                        "y": 82.7
+                    },
+                    "uuid": "558abe78-5d05-4a77-a0f3-9f5370e7811b"
+                },
+                {
+                    "description": "封装 J2",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 86.0
+                    },
+                    "uuid": "b65737c8-b9ec-4891-980d-799a8e1b9efd"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 D1",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 80.0
+                    },
+                    "uuid": "5f16d718-b3ca-4bf0-9f7f-dc74c77adac9"
+                },
+                {
+                    "description": "封装 C6",
+                    "pos": {
+                        "x": 55.3,
+                        "y": 84.3
+                    },
+                    "uuid": "acd5ea1a-0578-40d7-a126-6e69bd94f8e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 Q3",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 87.5
+                    },
+                    "uuid": "6003cd1e-6f82-4930-983d-309540fe730c"
+                },
+                {
+                    "description": "封装 J2",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 86.0
+                    },
+                    "uuid": "b65737c8-b9ec-4891-980d-799a8e1b9efd"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 Q3",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 87.5
+                    },
+                    "uuid": "6003cd1e-6f82-4930-983d-309540fe730c"
+                },
+                {
+                    "description": "封装 MH2",
+                    "pos": {
+                        "x": 112.0,
+                        "y": 85.0
+                    },
+                    "uuid": "b6e21f1d-19bd-49e9-a1e7-862bca7bd953"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 C23",
+                    "pos": {
+                        "x": 71.3,
+                        "y": 83.9
+                    },
+                    "uuid": "60119724-f0ec-4f14-be53-abb78e226ade"
+                },
+                {
+                    "description": "封装 U5",
+                    "pos": {
+                        "x": 70.8,
+                        "y": 81.2
+                    },
+                    "uuid": "746e3efd-9d0b-4577-8121-11e913404e8f"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 C23",
+                    "pos": {
+                        "x": 71.3,
+                        "y": 83.9
+                    },
+                    "uuid": "60119724-f0ec-4f14-be53-abb78e226ade"
+                },
+                {
+                    "description": "封装 R3",
+                    "pos": {
+                        "x": 70.7,
+                        "y": 85.8
+                    },
+                    "uuid": "b88bc7ce-81d9-43fb-a2cd-889a2ace2cd1"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 R20",
+                    "pos": {
+                        "x": 129.8,
+                        "y": 112.7
+                    },
+                    "uuid": "7f1c4f3c-2a80-468b-af7a-9004cd4fddc2"
+                },
+                {
+                    "description": "封装 ENC1",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 109.0
+                    },
+                    "uuid": "b6042c10-0d9b-41ad-94c2-7b13ad0dc29d"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 C20",
+                    "pos": {
+                        "x": 124.3,
+                        "y": 126.4
+                    },
+                    "uuid": "9d0d04bd-f6a1-4a9a-993d-0668a579012f"
+                },
+                {
+                    "description": "封装 J5",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 129.0
+                    },
+                    "uuid": "f1ba60af-7464-4551-bfaf-a9d0c95bd135"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 C15",
+                    "pos": {
+                        "x": 115.3,
+                        "y": 107.8
+                    },
+                    "uuid": "a334e03e-50a3-40d1-bba9-b010c422310b"
+                },
+                {
+                    "description": "封装 ENC1",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 109.0
+                    },
+                    "uuid": "b6042c10-0d9b-41ad-94c2-7b13ad0dc29d"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 U4",
+                    "pos": {
+                        "x": 63.5,
+                        "y": 86.5
+                    },
+                    "uuid": "a84e8f35-45ea-4516-bbaa-9f82a068ee7c"
+                },
+                {
+                    "description": "封装 J10",
+                    "pos": {
+                        "x": 66.5,
+                        "y": 83.5
+                    },
+                    "uuid": "d70ea77b-a2ec-482e-9a8f-7ba6fe15c2ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 MH6",
+                    "pos": {
+                        "x": 137.6,
+                        "y": 107.55
+                    },
+                    "uuid": "b1a13860-d702-4a4d-8d9b-db4f519b75e8"
+                },
+                {
+                    "description": "封装 BZ1",
+                    "pos": {
+                        "x": 145.3,
+                        "y": 106.2
+                    },
+                    "uuid": "c7fdf2fb-8cd5-4f45-9987-e323f0be1bac"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 MH6",
+                    "pos": {
+                        "x": 137.6,
+                        "y": 107.55
+                    },
+                    "uuid": "b1a13860-d702-4a4d-8d9b-db4f519b75e8"
+                },
+                {
+                    "description": "封装 Q5",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 104.0
+                    },
+                    "uuid": "f7e6543c-507b-43cc-a0b7-73a2c9df7eb4"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 ENC1",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 109.0
+                    },
+                    "uuid": "b6042c10-0d9b-41ad-94c2-7b13ad0dc29d"
+                },
+                {
+                    "description": "封装 D2",
+                    "pos": {
+                        "x": 131.5,
+                        "y": 107.0
+                    },
+                    "uuid": "e16f00cd-fc6f-44e3-bb27-98ee2d27e2e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 ENC1",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 109.0
+                    },
+                    "uuid": "b6042c10-0d9b-41ad-94c2-7b13ad0dc29d"
+                },
+                {
+                    "description": "封装 J5",
+                    "pos": {
+                        "x": 116.0,
+                        "y": 129.0
+                    },
+                    "uuid": "f1ba60af-7464-4551-bfaf-a9d0c95bd135"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "元件外框重叠",
+            "items": [
+                {
+                    "description": "封装 J2",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 86.0
+                    },
+                    "uuid": "b65737c8-b9ec-4891-980d-799a8e1b9efd"
+                },
+                {
+                    "description": "封装 J3",
+                    "pos": {
+                        "x": 121.5,
+                        "y": 89.5
+                    },
+                    "uuid": "d145dadb-b0b3-41cc-93fa-4ffc199f15a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "courtyards_overlap"
+        }
+    ]
+}

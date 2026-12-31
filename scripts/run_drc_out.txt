@@ -1,0 +1,33 @@
+[mainboard] kicad-cli drc rc=0
+发现 95 条违规项
+发现 40 个未连接的项目
+发现 0 个原理图一致性问题
+保存 DRC 报告到 D:/prowork/2026-12-29-20-39-26\scripts\mainboard_drc.json
+[mainboard] violations=95 (errors=26, warnings=69), unconnected=40, parity=0
+[mainboard] error types: {'copper_edge_clearance': 24, 'starved_thermal': 2}
+[mainboard] warning types: {'via_dangling': 17, 'track_dangling': 10, 'courtyards_overlap': 42}
+  ERR copper_edge_clearance at {'x': 61.914729, 'y': 94.557644}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2032 mm) | ['Edge.Cuts 上的 线段', '走线 [/5V_IN] (F.Cu), 长度: 26.1096 mm']
+  ERR copper_edge_clearance at {'x': 61.914729, 'y': 94.557644}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2322 mm) | ['Edge.Cuts 上的 线段', '走线 [/5V_IN] (F.Cu), 长度: 2.0814 mm']
+  ERR copper_edge_clearance at {'x': 149.0, 'y': 132.0}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2925 mm) | ['Edge.Cuts 上的 线段', '过孔 [/CHRG_SNS] (F.Cu - B.Cu)']
+  ERR copper_edge_clearance at {'x': 149.0, 'y': 132.0}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2803 mm) | ['Edge.Cuts 上的 线段', '过孔 [/CHRG_SNS] (F.Cu - B.Cu)']
+  ERR copper_edge_clearance at {'x': 127.5, 'y': 116.5}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2559 mm) | ['ENC1 的 NPTH 焊盘', '走线 [/SD_CMD] (F.Cu), 长度: 8.2525 mm']
+  ERR copper_edge_clearance at {'x': 52.9, 'y': 104.15}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2490 mm) | ['Edge.Cuts 上的 线段', '过孔 [/SD_CD] (F.Cu - B.Cu)']
+  ERR copper_edge_clearance at {'x': 116.5, 'y': 116.5}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2380 mm) | ['ENC1 的 NPTH 焊盘', '走线 [/STDBY_RAW] (B.Cu), 长度: 7.1812 mm']
+  ERR copper_edge_clearance at {'x': 59.557644, 'y': 127.085271}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2534 mm) | ['Edge.Cuts 上的 线段', '走线 [/STDBY_RAW] (B.Cu), 长度: 5.9585 mm']
+  ERR copper_edge_clearance at {'x': 59.5, 'y': 97.5}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2017 mm) | ['Edge.Cuts 上的 线段', '走线 [/STDBY_RAW] (B.Cu), 长度: 29.1839 mm']
+  ERR copper_edge_clearance at {'x': 61.35195, 'y': 94.728361}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2606 mm) | ['Edge.Cuts 上的 线段', '走线 [+3V3] (F.Cu), 长度: 21.4796 mm']
+  ERR copper_edge_clearance at {'x': 61.914729, 'y': 94.557644}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2376 mm) | ['Edge.Cuts 上的 线段', '走线 [+3V3] (F.Cu), 长度: 1.2287 mm']
+  ERR copper_edge_clearance at {'x': 56.184148, 'y': 108.429985}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2709 mm) | ['Edge.Cuts 上的 线段', '走线 [+3V3] (F.Cu), 长度: 9.8075 mm']
+  ERR copper_edge_clearance at {'x': 113.442356, 'y': 96.914729}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2990 mm) | ['Edge.Cuts 上的 线段', '过孔 [/ENC_B] (F.Cu - B.Cu)']
+  ERR copper_edge_clearance at {'x': 61.914729, 'y': 94.557644}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2886 mm) | ['Edge.Cuts 上的 线段', '走线 [/ENC_B] (B.Cu), 长度: 1.7283 mm']
+  ERR copper_edge_clearance at {'x': 61.914729, 'y': 94.557644}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2886 mm) | ['Edge.Cuts 上的 线段', '走线 [/ENC_B] (B.Cu), 长度: 8.6681 mm']
+  ERR copper_edge_clearance at {'x': 61.914729, 'y': 94.557644}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2989 mm) | ['Edge.Cuts 上的 线段', '走线 [/ENC_B] (B.Cu), 长度: 0.8044 mm']
+  ERR copper_edge_clearance at {'x': 51.0, 'y': 68.0}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2195 mm) | ['Edge.Cuts 上的 线段', '过孔 [/BAT_RAW] (F.Cu - B.Cu)']
+  ERR copper_edge_clearance at {'x': 127.5, 'y': 116.5}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2027 mm) | ['ENC1 的 NPTH 焊盘', '走线 [/BAT_RAW] (B.Cu), 长度: 16.3276 mm']
+  ERR copper_edge_clearance at {'x': 56.184148, 'y': 108.429985}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2131 mm) | ['Edge.Cuts 上的 线段', '走线 [/BAT_RAW] (B.Cu), 长度: 3.8522 mm']
+  ERR copper_edge_clearance at {'x': 55.304163, 'y': 105.145837}: 电路板边缘间距违规 (board setup constraints edge 间距 0.3000 mm; 实际 0.2189 mm) | ['Edge.Cuts 上的 线段', '走线 [/BAT_RAW] (B.Cu), 长度: 3.4718 mm']
+  UNCONN sample: {'description': '项目之间的连接缺失', 'items': [{'description': '走线 [/CHRG_RAW] (F.Cu), 长度: 2.7121 mm', 'pos': {'x': 120.8129, 'y': 128.635}, 'uuid': '5b0f465d-e15a-4ce5-9488-9c227f33e1fe'}, {'description': 'F.Cu 上 R11 的焊盘 1 [/CHRG_RAW]', 'pos': {'x': 113.6, 'y': 130.7}, 'uuid': '92952923-1759-430a-9d20-f2b5938015d2'}], 'severity': 'error', 'type': 'unconne
+  UNCONN sample: {'description': '项目之间的连接缺失', 'items': [{'description': '走线 [/5V_IN] (F.Cu), 长度: 2.1824 mm', 'pos': {'x': 115.9, 'y': 84.3}, 'uuid': '1f830b0e-9852-42a3-aa57-651cd27d1659'}, {'description': 'F.Cu 上 Q1 的焊盘 2 [/5V_IN]', 'pos': {'x': 114.15, 'y': 92.5}, 'uuid': 'b70c5904-7487-41fe-9b17-7e3357f2fcca'}], 'severity': 'error', 'type': 'unconnected_items'}
+  UNCONN sample: {'description': '项目之间的连接缺失', 'items': [{'description': '走线 [/CHRG_SNS] (B.Cu), 长度: 7.1114 mm', 'pos': {'x': 91.4946, 'y': 87.5584}, 'uuid': '01919d24-6e6f-4d0c-8a81-94a6fa7f0768'}, {'description': '走线 [/CHRG_SNS] (B.Cu), 长度: 0.9832 mm', 'pos': {'x': 97.5713, 'y': 130.7245}, 'uuid': '017b3108-f8bc-4ef0-8c38-21b9ec00ee8c'}], 'severity': 'error', 'typ
+  UNCONN sample: {'description': '项目之间的连接缺失', 'items': [{'description': '走线 [/IO0] (F.Cu), 长度: 2.3000 mm', 'pos': {'x': 52.2, 'y': 81.1}, 'uuid': 'c79578e2-2f7c-47d2-8ce5-b1a8876832b6'}, {'description': '走线 [/IO0] (F.Cu), 长度: 16.9400 mm', 'pos': {'x': 105.75, 'y': 70.25}, 'uuid': '5765d725-b60c-40ac-88a8-017f7a2625d5'}], 'severity': 'error', 'type': 'unconnected_it
+  UNCONN sample: {'description': '项目之间的连接缺失', 'items': [{'description': '走线 [/SD_CMD] (B.Cu), 长度: 5.2001 mm', 'pos': {'x': 105.0695, 'y': 84.6261}, 'uuid': '45b2efbc-800f-4417-9dcf-597a221a12e9'}, {'description': 'F.Cu 上 R21 的焊盘 2 [/SD_CMD]', 'pos': {'x': 58.6, 'y': 84.2}, 'uuid': 'ac8aded5-e6c9-46d9-9c99-21604a20c0be'}], 'severity': 'error', 'type': 'unconnected_i

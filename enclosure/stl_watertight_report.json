@@ -1,0 +1,37 @@
+{
+ "back_shell.stl": {
+  "watertight": true,
+  "volume_mm3": 15601.8,
+  "est_PLA_grams_100pct": 19.3
+ },
+ "dock_body.stl": {
+  "watertight": true,
+  "volume_mm3": 27881.8,
+  "est_PLA_grams_100pct": 34.6
+ },
+ "front_shell.stl": {
+  "watertight": true,
+  "volume_mm3": 12800.4,
+  "est_PLA_grams_100pct": 15.9
+ },
+ "knob_cap.stl": {
+  "watertight": true,
+  "volume_mm3": 1347.0,
+  "est_PLA_grams_100pct": 1.7
+ },
+ "mic_duct_ring.stl": {
+  "watertight": true,
+  "volume_mm3": 74.4,
+  "est_PLA_grams_100pct": 0.1
+ },
+ "power_slider_cap.stl": {
+  "watertight": true,
+  "volume_mm3": 62.3,
+  "est_PLA_grams_100pct": 0.1
+ },
+ "rec_key_cap.stl": {
+  "watertight": true,
+  "volume_mm3": 209.8,
+  "est_PLA_grams_100pct": 0.3
+ }
+}

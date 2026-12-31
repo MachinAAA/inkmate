@@ -1,0 +1,8 @@
+  position check J1 (EP1) max err mm: 0.0
+  position check J2 (EP2) max err mm: 0.0
+  position check J5 (J_BAT) max err mm: 0.0
+  position check ENC1 (EC11) max err mm: 0.0
+  position check J3 (J_MIC) max err mm: 0.0
+  position check J6 (TF) max err mm: 0.0
+[mainboard] placed 37 fixed footprints, dumped 163 pads -> D:/prowork/2026-12-29-20-39-26\scripts\mainboard_fixed_pads.json
+[dock] placed 13 fixed footprints, dumped 34 pads -> D:/prowork/2026-12-29-20-39-26\scripts\dock_fixed_pads.json
